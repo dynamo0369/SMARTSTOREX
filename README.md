@@ -1,3 +1,8 @@
+## Contact Details
+Contact ID : CCY75Y7PUQ2W7Z3NDTJSFC4MWMBGFJ2I6XMGCT4S53DCELV5ZOLDDS4U
+
+
+![alt text](image.png)
 # SmartStoreX — A Decentralized Smart Store Powered by NFTs and Stellar Blockchain
 
 ## Project Description
@@ -77,7 +82,3 @@ SmartStoreX aims to empower both sellers and buyers by providing a transparent, 
 - **Seller Verification**: Reputation system with on-chain verification badges
 - **Dispute Resolution**: Community-driven dispute resolution mechanism
 
-## Contact Details
-Contact ID : CCY75Y7PUQ2W7Z3NDTJSFC4MWMBGFJ2I6XMGCT4S53DCELV5ZOLDDS4U
-
-![alt text](image.png)
